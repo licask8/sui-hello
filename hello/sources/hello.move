@@ -1,0 +1,13 @@
+module 0x0::pratica_sui;
+
+use std::debug::print;
+use std::string::utf8;
+
+fun pratica() {
+    print(&utf8(b"Hello, World! aprendendo algo novo"));
+}
+
+#[test]
+fun teste() {
+    pratica();
+}
